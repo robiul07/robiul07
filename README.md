@@ -11,9 +11,10 @@ Cybersecurity student at Wayne County Community College District and incoming Da
 | Repository | Focus | Validation |
 | :--- | :--- | :--- |
 | [Rack Capacity Planner](https://github.com/robiul07/rack-capacity-planner) | Rack-unit allocation, placement conflicts and estimated power budget | 7 local unit tests passed |
+| [Network Configuration Auditor](https://github.com/robiul07/network-configuration-auditor) | IPv4 configuration review, duplicate IP and gateway validation | 8 local unit tests passed |
 | [IT Infrastructure Toolkit](https://github.com/robiul07/it-infrastructure-toolkit) | SQLite asset inventory, subnet checks, system health and log analysis | 7 local unit tests passed |
 
-Each repository includes runnable Python code, fictional sample data, instructions, troubleshooting examples and documented limits.
+Across the three technical repositories, 22 local unit tests passed. Each repository includes runnable Python code, fictional sample data, instructions, troubleshooting examples and documented limits.
 
 ## Infrastructure learning path
 
